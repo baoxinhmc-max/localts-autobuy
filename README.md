@@ -21,6 +21,8 @@ Chỉ cần 1 file exe, không phải cài gì thêm.
 - Tự lấy acc khi shop giao xong, **gửi Discord** (webhook hoặc bot nhắn riêng).
 - Xử lý shop hoàn tiền / hoàn acc lỗi (tự mua bù), hết số dư, bị người khác giành hàng.
 - **Kho nick**: mỗi nick 1 dòng, lọc theo danh mục/sản phẩm, phân trang, copy, **tải .txt**, đánh dấu đã bán, tự xóa nick đã bán sau 24h.
+- **Bot Discord bán acc** từ kho nick: bảng bán 2 nút (có/không bảo hành), khách nhập số lượng, bot giữ hàng + gửi QR PayOS, có tiền là nhắn riêng acc. Ping role khi có hàng, bấm biểu cảm nhận role, đánh giá đăng lên kênh.
+- **Bảo hành bằng ticket**: khách mở ticket riêng gửi bằng chứng, staff xác nhận là bot gửi acc mới.
 - File shop trả **gộp nhiều nick** được tự tách mỗi dòng 1 nick; mỗi nick lưu 1 file `.txt` theo thư mục danh mục.
 
 ## Cách dùng
